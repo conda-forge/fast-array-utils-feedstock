@@ -3,7 +3,7 @@ schema_version: 1
 context:
   name: fast-array-utils
   version: "1.6.0"
-  python_min: "3.12"
+  python_min: "3.13"
 
 package:
   name: ${{ name|lower }}
@@ -29,19 +29,19 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - numpy >=2
+    - numpy >=2.1
     - array-api-compat
   run_constraints:
-    - numba >=0.57
+    - numba >=0.61
     - dask >=2023.6.1
-    - scipy >=1.13
+    - scipy >=1.15
   extras:
     accel:
-      - numba >=0.57
+      - numba >=0.61
     dask:
       - dask >=2023.6.1
     sparse:
-      - scipy >=1.13
+      - scipy >=1.15
     full:
       - fast-array-utils[extras=[accel, dask, sparse]]
       - h5py
