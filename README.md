@@ -3,7 +3,7 @@ About fast-array-utils-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/fast-array-utils-feedstock/blob/main/LICENSE.txt)
 
-Home: https://icb-fast-array-utils.readthedocs-hosted.com/
+Home: https://fast-array-utils.scverse.org/
 
 Package license: MPL-2.0
 
